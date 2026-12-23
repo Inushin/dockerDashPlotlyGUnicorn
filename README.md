@@ -78,3 +78,4 @@ If you find any bug or just want to give your feedback (remember the ⭐ ^^), **
 
 - 1.0 - Repository created - 20/09/2022
 - [v1.1 - Current](https://github.com/Inushin/dockerDashPlotlyGUnicorn/tree/v1.1) - Update README, create a separate branch for the Dockerfile's repo, and add custom image to the main branch - 18/11/2022
+- 2.0 - Versions updated - 23/12/2026
