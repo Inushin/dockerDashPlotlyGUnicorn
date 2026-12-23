@@ -1,8 +1,9 @@
- version: '3.7'
-
  services:
    dash:
-     image: inushin/dash-plotly
+     build:
+       context: .
+     image: inushin/dash-plotly:latest
+     pull_policy: build
      hostname: dash
      container_name: dash
      restart: always
