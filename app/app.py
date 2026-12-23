@@ -31,4 +31,4 @@ app.layout = html.Div([
 ])
 
 if __name__=='__main__':
-    app.run_server(port=8050, host='127.0.0.1')
+    app.run(port=8050, host='127.0.0.1')
